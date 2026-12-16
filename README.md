@@ -29,8 +29,8 @@
 ## 📊 GitHub activity
 
 <p align="center">
-  <img width="57%" src="https://streak-stats.demolab.com/?user=mukulsharmao7&theme=transparent&hide_border=true" alt="Total contributions, current streak and longest streak" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukulsharmao7&layout=compact&theme=transparent&hide_border=true" alt="Most used languages across public repositories" />
+  <img width="420" src="https://streak-stats.demolab.com/?user=mukulsharmao7&theme=transparent&hide_border=true" alt="Total contributions, current streak and longest streak" />
+  <img width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukulsharmao7&layout=compact&theme=transparent&hide_border=true" alt="Most used languages across public repositories" />
 </p>
 
 <sub>Language shares are based on file sizes in public repositories. GitHub counts Jupyter notebooks separately from Python.</sub>
