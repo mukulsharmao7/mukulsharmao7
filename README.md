@@ -1,24 +1,23 @@
-# Hi, I'm Mukul Sharma 👋
+# Mukul Sharma
 
-**MCA student at IIIT Bhopal · Google Student Ambassador 2026**
+**AI Engineering · Machine Learning · Generative AI**  
+MCA at IIIT Bhopal · Google Student Ambassador 2026
 
 [LinkedIn](https://www.linkedin.com/in/mukul-sharma-608299263/) · [LeetCode](https://leetcode.com/u/mukulshar2dgc/) · [Repositories](https://github.com/mukulsharmao7?tab=repositories)
 
-I'm learning to build AI systems from the data up. Right now I'm exploring a question in customer support: **when should an AI assistant take the next step, and when should it ask a person for help?**
+## My path into AI engineering
 
-I'm studying how support conversations unfold, practicing API calls in Python, and learning how to evaluate the decisions an agent makes. I'm especially interested in machine learning, generative AI, and MLOps.
+I started with algorithms in C++ and data analysis in Python. Working with wearable sensor data and EEG signals drew me into machine learning. Both taught me to ask a question before trusting a model's accuracy: how well does it work for someone it has never seen before?
 
-## Explore my work
+That question shapes how I approach AI engineering, from preparing datasets and evaluating deep learning models to designing AI agents. I care about reproducible experiments, clear evaluation criteria, and knowing when a system needs human judgment.
 
-| Repository | What you'll find |
-| --- | --- |
-| [AI Study Companion](https://github.com/mukulsharmao7/AI-Study-Companion) | A study assistant built with Python and Streamlit. |
-| [Daily Python Journey](https://github.com/mukulsharmao7/Daily-python-journey) | Jupyter notebooks where I practice Python concepts. |
-| [100 Days of LeetCode](https://github.com/mukulsharmao7/100-days-leetcode) | My C++ solutions to data structure and algorithm problems. |
+**Languages** &nbsp; Python · C++ · SQL  
+**Tools** &nbsp; pandas · NumPy · Jupyter · Streamlit · Git
 
-## GitHub stats
+## GitHub activity
 
-[![Followers](https://img.shields.io/github/followers/mukulsharmao7?style=flat&label=Followers&color=0969da)](https://github.com/mukulsharmao7?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/mukulsharmao7?style=flat&label=Stars%20earned&color=8250df)](https://github.com/mukulsharmao7?tab=repositories)
-[![Study Companion forks](https://img.shields.io/github/forks/mukulsharmao7/AI-Study-Companion?style=flat&label=Study%20Companion%20forks&color=117864)](https://github.com/mukulsharmao7/AI-Study-Companion/forks)
+![Total contributions, current streak and longest streak](https://streak-stats.demolab.com/?user=mukulsharmao7&theme=transparent&hide_border=true)
 
+![Most used languages across public repositories](https://github-readme-stats.vercel.app/api/top-langs/?username=mukulsharmao7&layout=compact&theme=transparent&hide_border=true)
+
+<sub>Language percentages reflect file sizes in public repositories. GitHub counts Jupyter notebooks separately from Python.</sub>
